@@ -1,0 +1,61 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[1] "Chinese (Simplified)_China.utf8"
+=== MDD (ieu-b-102, Howard 2019) -> FinnGen R13 torticollis === 
+Run:2026-11-25 21:33:53| TwoSampleMR0.7.13 
+Instruments:50| outcome rows:49 
+Matched instruments with outcome data:49 
+Harmonising MDD (ieu-b-102) (ieu-b-102) and Spasmodic torticollis (FinnGen R13) (FinnGen_R13_G6)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2876520, rs4730387
+Harmonising MDD (ieu-b-102) (ieu-b-102) and Spasmodic torticollis (FinnGen R13) (FinnGen_R13_G6)
+Removing the following SNPs for being palindromic:
+rs12919291, rs12967143, rs28541419, rs2876520, rs354155, rs4730387, rs4936276, rs754287, rs76954012
+harmonised(action=2)=47 action3=40 palindromic=7 max|dEAF|=0.1703 F mean=38.65 min=29.75 
+Analysing 'ieu-b-102' on 'FinnGen_R13_G6'
+                                                      method  nsnp     OR
+                                                      <char> <num>  <num>
+1:                                 Inverse variance weighted    47 1.9216
+2: Inverse variance weighted (multiplicative random effects)    47 1.9216
+3:                 Inverse variance weighted (fixed effects)    47 1.9216
+4:                                                  MR Egger    47 0.9620
+5:                                           Weighted median    47 2.8201
+6:                                             Weighted mode    47 3.8798
+7:                                               Simple mode    47 4.3745
+       lo      hi       p
+    <num>   <num>   <num>
+1: 1.1267  3.2775 0.01650
+2: 1.1267  3.2775 0.01650
+3: 1.2249  3.0147 0.00447
+4: 0.0395 23.4294 0.98100
+5: 1.4551  5.4656 0.00213
+6: 0.9498 15.8494 0.06530
+7: 1.0567 18.1098 0.04750
+PRIMARY IVW: OR=1.9216 [1.1267,3.2775] p=0.01649 
+Q=64.66 df=46 p=0.03603 I2=28.86% | Egger intercept p=0.6686 
+LOO range=0.5952 to 0.7547 sign flip=FALSE any p>0.05=FALSE 
+Wald concordance=70.2% 
+Analysing 'ieu-b-102' on 'FinnGen_R13_G6'
+Analysing 'ieu-b-102' on 'FinnGen_R13_G6'
+Analysing 'ieu-b-102' on 'FinnGen_R13_G6'
+Analysing 'ieu-b-102' on 'FinnGen_R13_G6'
+Warning message:
+In mr_presso(BetaOutcome = "beta.outcome", BetaExposure = "beta.exposure",  :
+  No outlier were identified, therefore the results for the outlier-corrected MR are set to NA
+MR-PRESSO p=0.047 outliers=none 
+Warning message:
+In CIfunc() :
+  The exact Q-statistic exceeds its critical value, so the fixed effect exact confidence interval is empty and is returned as NA. Consider the random effects exact estimate.
+Radial outliers=none 
+                  analysis  nsnp     OR     lo     hi        p
+                    <char> <num>  <num>  <num>  <num>    <num>
+1:                 Primary    47 1.9216 1.1267 3.2775 0.016490
+2:          No palindromes    40 2.0562 1.1415 3.7037 0.016360
+3:     Exclude |dEAF|>0.10    44 2.2141 1.3186 3.7177 0.002646
+4: Exclude outcome-nominal    41 1.8664 1.1535 3.0199 0.011040
+5:        Complete alleles    47 1.9216 1.1267 3.2775 0.016490
+Power OR=1.5:31.9% | 80% power OR=2.145 | Steiger correct=FALSE 
+=== DONE === 

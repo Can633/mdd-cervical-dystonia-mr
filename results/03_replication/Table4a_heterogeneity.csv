@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+ieu-b-102,FinnGen_R13_G6,Spasmodic torticollis (FinnGen R13),MDD (ieu-b-102),Inverse variance weighted,64.6603445579886,46,0.0360345219922181
+ieu-b-102,FinnGen_R13_G6,Spasmodic torticollis (FinnGen R13),MDD (ieu-b-102),MR Egger,64.394606618317,45,0.0303346488270654

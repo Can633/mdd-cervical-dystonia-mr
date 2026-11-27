@@ -1,0 +1,2 @@
+direction,n_tools,n_after_prune,n_harmonised,F_mean,F_min,n_F_lt_30,IVW_OR,IVW_lo,IVW_hi,IVW_p,egger_intercept_p,detectable_OR_80pct
+ISO dystonia -> MDD (exploratory),52,12,11,22.6905193510624,20.8513023609708,11,1.00195835000257,0.993748302905888,1.01023622601844,0.641173889779165,0.586983880633375,1.01183001887912

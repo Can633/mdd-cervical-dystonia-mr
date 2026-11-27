@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+MDD_PGC2025_EUR,FinnGen_R13_G6_SPASMODIC_TORTICOLLIS,Spasmodic torticollis (FinnGen R13),"Major depressive disorder (PGC 2025, no23andMe, EUR)",Inverse variance weighted,201.927716272023,194,0.333287553717185
+MDD_PGC2025_EUR,FinnGen_R13_G6_SPASMODIC_TORTICOLLIS,Spasmodic torticollis (FinnGen R13),"Major depressive disorder (PGC 2025, no23andMe, EUR)",MR Egger,201.863739878946,193,0.316240338285142

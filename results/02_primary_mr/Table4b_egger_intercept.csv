@@ -1,0 +1,2 @@
+id.exposure,id.outcome,outcome,exposure,egger_intercept,se,pval
+MDD_PGC2025_EUR,FinnGen_R13_G6_SPASMODIC_TORTICOLLIS,Spasmodic torticollis (FinnGen R13),"Major depressive disorder (PGC 2025, no23andMe, EUR)",0.00392370564956325,0.0158648893394784,0.804923420424436

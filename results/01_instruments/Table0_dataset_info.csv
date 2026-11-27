@@ -1,0 +1,22 @@
+item,value
+exposure_file,pgc-mdd2025_no23andMe_eur_v3-49-24-11_formatted.tsv.gz
+outcome_file,finngen_R13_G6_SPASMODIC_TORTICOLLIS
+exposure_build,GRCh37
+outcome_build,GRCh38
+exposure_cases_max,412305
+exposure_controls_max,1588397
+outcome_cases,1185
+outcome_controls,499001
+p_threshold,5e-8
+clump_r2,0.001
+clump_kb,10000
+clump_population,EUR (1000G via OpenGWAS API)
+n_significant_before_clump,14446
+n_instruments_after_clump,198
+n_instruments_analysed,195
+n_palindromic,15
+mean_F,44.03
+min_F,29.57
+n_F_below_10,0
+sum_R2,0.0066936
+mean_EAF,0.3119

@@ -1,0 +1,115 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+=== FINAL MR ANALYSIS LOG ===
+Run time      : 2026-11-08 20:10:42
+R             : R version 4.5.3 (2026-03-11 ucrt)
+TwoSampleMR   : 0.7.13
+MRPRESSO      : 1.0
+RadialMR      : 1.2.5
+ggplot2       : 4.0.3
+
+--- 1. DATA RECONSTRUCTION ---
+Exposure instruments (clumped): 198
+Outcome rows extracted         : 195
+Outcome cases / controls       : 1185 / 499001  (cases verified at r13.risteys.finngen.fi)
+Harmonising Major depressive disorder (PGC 2025, no23andMe, EUR) (MDD_PGC2025_EUR) and Spasmodic torticollis (FinnGen R13) (FinnGen_R13_G6_SPASMODIC_TORTICOLLIS)
+Harmonising Major depressive disorder (PGC 2025, no23andMe, EUR) (MDD_PGC2025_EUR) and Spasmodic torticollis (FinnGen R13) (FinnGen_R13_G6_SPASMODIC_TORTICOLLIS)
+Removing the following SNPs for being palindromic:
+rs117723312, rs12116805, rs2680293, rs2744475, rs2947144, rs35277073, rs45534736, rs6863440, rs7008736, rs7023933, rs73046641, rs7617959, rs780024, rs8081517, rs992731
+Primary harmonised SNPs (action=2)      : 195
+Conservative harmonised SNPs (action=3) : 180
+Palindromic SNPs in primary set         : 15
+Ambiguous (EAF ~0.5) SNPs              : 0
+Incompatible alleles removed           : 0
+max |EAF.diff|                         : 0.1543
+Reproducibility: identical SNP set to stored harmonised data: TRUE
+
+--- 2. INSTRUMENT STRENGTH ---
+F statistic: mean 44.03 median 39.88 min 29.57 max 118.05 | F<10 : 0
+Sum of per-SNP R2 : 0.006694 | mean EAF : 0.3119
+
+--- 3. MAIN MR ESTIMATES ---
+Analysing 'MDD_PGC2025_EUR' on 'FinnGen_R13_G6_SPASMODIC_TORTICOLLIS'
+                                                      method  nsnp     OR
+                                                      <char> <num>  <num>
+1:                                 Inverse variance weighted   195 1.5055
+2: Inverse variance weighted (multiplicative random effects)   195 1.5055
+3:                 Inverse variance weighted (fixed effects)   195 1.5055
+4:                                                  MR Egger   195 1.2572
+5:                                           Weighted median   195 1.3835
+6:                                             Weighted mode   195 1.2766
+7:                                               Simple mode   195 1.0628
+    OR_lo  OR_hi    pval
+    <num>  <num>   <num>
+1: 1.1003 2.0599 0.01050
+2: 1.1003 2.0599 0.01050
+3: 1.1071 2.0471 0.00908
+4: 0.2913 5.4260 0.75900
+5: 0.8910 2.1483 0.14800
+6: 0.3263 4.9949 0.72600
+7: 0.2468 4.5777 0.93500
+PRIMARY IVW: OR = 1.5055 [1.1003, 2.0599]  p = 0.01055
+
+--- 4. HETEROGENEITY / PLEIOTROPY ---
+Cochran Q (IVW) = 201.93 df = 194 p = 0.3333 | I2 = 3.93%
+MR-Egger intercept = 0.003924 (SE 0.015865) p = 0.8049
+Single-SNP nominal p<0.05 : 8 | Bonferroni p<0.000256 : 0
+LOO IVW beta range : 0.37835 to 0.44555 | any direction flip : FALSE | any LOO p>0.05 : FALSE
+Wald ratios concordant with IVW direction : 56.9%
+
+--- 5. SENSITIVITY ANALYSES ---
+Analysing 'MDD_PGC2025_EUR' on 'FinnGen_R13_G6_SPASMODIC_TORTICOLLIS'
+Conservative IVW OR = 1.542 p = 0.00974
+Analysing 'MDD_PGC2025_EUR' on 'FinnGen_R13_G6_SPASMODIC_TORTICOLLIS'
+Excluding 7 outcome-associated SNPs: IVW OR = 1.4132 p = 0.03034
+Running MR-PRESSO with 1000 permutations ...
+Warning message:
+In mr_presso(BetaOutcome = "beta.outcome", BetaExposure = "beta.exposure",  :
+  No outlier were identified, therefore the results for the outlier-corrected MR are set to NA
+MR-PRESSO global test: GR-stat =  p = 
+MR-PRESSO outliers   : none
+MR-PRESSO distortion p: 
+        Exposure       MR Analysis Causal Estimate        Sd   T-stat
+          <char>            <char>           <num>     <num>    <num>
+1: beta.exposure               Raw       0.4090988 0.1599718 2.557318
+2: beta.exposure Outlier-corrected              NA        NA       NA
+      P-value
+        <num>
+1: 0.01131253
+2:         NA
+Warning message:
+In as.data.table.list(x, keep.rownames = keep.rownames, check.names = check.names,  :
+  Item 2 has 2 rows but longest item has 5; recycled with remainder.
+RadialMR IVW object saved
+Radial IVW outliers (alpha=0.05): none
+
+--- IVW across sensitivity scenarios ---
+                       analysis  nsnp     OR  OR_lo  OR_hi    pval
+                         <char> <num>  <num>  <num>  <num>   <num>
+1:                      Primary   195 1.5055 1.1003 2.0599 0.01055
+2:       Conservative harmonise   180 1.5420 1.1104 2.1414 0.00974
+3: Exclude outcome-nominal SNPs   188 1.4132 1.0334 1.9327 0.03034
+                                         note
+                                       <char>
+1:              All harmonised SNPs, action=2
+2: action=3, all 15 palindromic SNPs excluded
+3:         removed 7 SNPs with outcome p<0.05
+
+--- 6. DIRECTIONALITY / POWER ---
+Standard Steiger (effect-size based): r2_exp = 0.005335 r2_out = 0.02707 correct_direction = FALSE p = 0
+Alternative Steiger (p-value based): r2_exp = 0.003053 r2_out = 0.0001699 ratio = 17.97 | exposure>outcome: TRUE
+Approximate power (IVW SE = 0.16) for OR=1.5: 71.7%
+Minimum OR detectable with 80% power: 1.565
+
+--- 7. FIGURES ---
+  saved Fig1_scatter.png / .pdf
+  saved Fig2_forest_single_SNP.png / .pdf
+  saved Fig3_leave_one_out.png / .pdf
+  saved Fig4_funnel.png / .pdf
+  saved Fig5_method_forest.png / .pdf
+  saved Fig6_sensitivity_IVW.png / .pdf
+
+=== ALL ANALYSES COMPLETED ===

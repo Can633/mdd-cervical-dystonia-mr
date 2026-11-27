@@ -1,0 +1,2 @@
+id.exposure,id.outcome,exposure,outcome,snp_r2.exposure,snp_r2.outcome,correct_causal_direction,steiger_pval
+MDD_PGC2025_EUR,FinnGen_R13_G6_SPASMODIC_TORTICOLLIS,"Major depressive disorder (PGC 2025, no23andMe, EUR)",Spasmodic torticollis (FinnGen R13),0.00533545049245496,0.0270741854639558,FALSE,0

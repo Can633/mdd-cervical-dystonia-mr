@@ -1,0 +1,128 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[1] "Chinese (Simplified)_China.utf8"
+
+===== MODEL:main=====
+SNPs:195| exposures:MDD, insomnia, neuroticism, pain_back
+-- IVW --
+  id.exposure            b        se         OR        OR_lo     OR_hi
+1         MDD  0.490789628 0.1775676 1.63360565 1.1534496199  2.313640
+2    insomnia  0.920503441 1.2904569 2.51055399 0.2001292180 31.494059
+3 neuroticism -0.009521919 0.1779775 0.99052327 0.6988229994  1.403984
+4   pain_back -3.404506107 2.2493508 0.03322322 0.0004043484  2.729781
+         pval
+1 0.005710467
+2 0.475650284
+3 0.957332980
+4 0.130139868
+Performing feature selection
+LASSO:MDD, pain_back
+Analysing 'MDD' on 'Torticollis'
+Analysing 'insomnia' on 'Torticollis'
+Analysing 'neuroticism' on 'Torticollis'
+Analysing 'pain_back' on 'Torticollis'
+
+===== MODEL:pain_headache=====
+SNPs:195| exposures:MDD, insomnia, neuroticism, pain_headache
+-- IVW --
+    id.exposure           b        se        OR       OR_lo     OR_hi
+1           MDD  0.47306611 0.1804296 1.6049075 1.126847795  2.285782
+2      insomnia  0.47407606 1.2503103 1.6065292 0.138548874 18.628343
+3   neuroticism -0.05643189 0.1784860 0.9451309 0.666134016  1.340980
+4 pain_headache -1.84930436 2.4540031 0.1573466 0.001282235 19.308427
+         pval
+1 0.008744414
+2 0.704564062
+3 0.751873565
+4 0.451097362
+Performing feature selection
+LASSO:MDD
+Analysing 'MDD' on 'Torticollis'
+Analysing 'insomnia' on 'Torticollis'
+Analysing 'neuroticism' on 'Torticollis'
+Analysing 'pain_headache' on 'Torticollis'
+
+===== MODEL:pain_neck=====
+SNPs:195| exposures:MDD, insomnia, neuroticism, pain_neck_shoulder
+-- IVW --
+         id.exposure           b        se         OR        OR_lo     OR_hi
+1                MDD  0.50496663 0.1779750 1.65693022 1.168985e+00  2.348549
+2           insomnia  1.19923744 1.3252658 3.31758611 2.470206e-01 44.556518
+3        neuroticism  0.02322353 0.1816318 1.02349529 7.169317e-01  1.461147
+4 pain_neck_shoulder -4.78520036 2.7437292 0.00835245 3.857487e-05  1.808520
+         pval
+1 0.004549824
+2 0.365516606
+3 0.898259370
+4 0.081150403
+Performing feature selection
+LASSO:MDD
+Analysing 'MDD' on 'Torticollis'
+Analysing 'insomnia' on 'Torticollis'
+Analysing 'neuroticism' on 'Torticollis'
+Analysing 'pain_neck_shoulder' on 'Torticollis'
+
+===== MODEL:ins_alt=====
+SNPs:195| exposures:MDD, insomnia_alt, neuroticism, pain_back
+-- IVW --
+   id.exposure           b        se         OR        OR_lo     OR_hi
+1          MDD  0.49468991 0.1777978 1.63998962 1.1574349189  2.323730
+2 insomnia_alt  0.46467801 1.2718061 1.59150166 0.1315903055 19.248208
+3  neuroticism  0.01970364 0.1770475 1.01989904 0.7208606078  1.442989
+4    pain_back -3.19712370 2.2820458 0.04087962 0.0004666489  3.581157
+         pval
+1 0.005397215
+2 0.714836276
+3 0.911386277
+4 0.161217014
+Performing feature selection
+LASSO:MDD
+Analysing 'MDD' on 'Torticollis'
+Analysing 'insomnia_alt' on 'Torticollis'
+Analysing 'neuroticism' on 'Torticollis'
+Analysing 'pain_back' on 'Torticollis'
+
+===== MODEL:neu_alt=====
+SNPs:194| exposures:MDD, insomnia, neuroticism_alt, pain_back
+-- IVW --
+      id.exposure           b        se         OR        OR_lo     OR_hi
+1             MDD  0.48999498 0.1774399 1.63230802 1.1528218781  2.311224
+2        insomnia  0.97816005 1.2783387 2.65955829 0.2171028888 32.580176
+3 neuroticism_alt -0.04658219 0.2768982 0.95448611 0.5547139518  1.642367
+4       pain_back -3.33062411 2.2492598 0.03577077 0.0004354314  2.938576
+         pval
+1 0.005754183
+2 0.444163990
+3 0.866403480
+4 0.138669334
+Performing feature selection
+LASSO:MDD
+Analysing 'MDD' on 'Torticollis'
+Analysing 'insomnia' on 'Torticollis'
+Analysing 'neuroticism_alt' on 'Torticollis'
+Analysing 'pain_back' on 'Torticollis'
+
+===== MODEL:both_alt=====
+SNPs:194| exposures:MDD, insomnia_alt, neuroticism_alt, pain_back
+-- IVW --
+      id.exposure            b        se         OR       OR_lo     OR_hi
+1             MDD  0.495308600 0.1776749 1.64100458 1.158430192  2.324608
+2    insomnia_alt  0.531317761 1.2666641 1.70117257 0.142082998 20.368293
+3 neuroticism_alt -0.004576378 0.2769163 0.99543408 0.578490925  1.712886
+4       pain_back -3.112825076 2.2802965 0.04447513 0.000509436  3.882798
+         pval
+1 0.005307972
+2 0.674878348
+3 0.986814593
+4 0.172222687
+Performing feature selection
+LASSO:MDD, pain_back
+Analysing 'MDD' on 'Torticollis'
+Analysing 'insomnia_alt' on 'Torticollis'
+Analysing 'neuroticism_alt' on 'Torticollis'
+Analysing 'pain_back' on 'Torticollis'
+
+DONE

@@ -1,0 +1,88 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+[1] "Chinese (Simplified)_China.utf8"
+=== REVERSE exploratory MR: isolated dystonia -> MDD (PGC 2025) === 
+Run:2026-11-26 14:32:20| TwoSampleMR0.7.13 
+ISO tools p<5e-6:52| MDD matched:49 
+After 1Mb distance pruning:12tools 
+Matched after pruning:11 
+Harmonising Isolated dystonia (GCST90428086) (ISO_DYSTONIA_GCST90428086) and MDD (PGC 2025, no23andMe, EUR) (MDD_PGC2025_EUR)
+Harmonising Isolated dystonia (GCST90428086) (ISO_DYSTONIA_GCST90428086) and MDD (PGC 2025, no23andMe, EUR) (MDD_PGC2025_EUR)
+Removing the following SNPs for being palindromic:
+rs17005035, rs5999117
+Harmonised primary=11 action3=9 palindromic=2 max|dEAF|=0.0333 
+F: mean 22.69 min 20.85 F<10: 0 F<30: 11 | sumR2=0.04906 
+
+--- MAIN REVERSE MR --- 
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+                                                      method  nsnp     OR
+                                                      <char> <num>  <num>
+1:                                 Inverse variance weighted    11 1.0020
+2: Inverse variance weighted (multiplicative random effects)    11 1.0020
+3:                 Inverse variance weighted (fixed effects)    11 1.0020
+4:                                                  MR Egger    11 1.0091
+5:                                           Weighted median    11 1.0021
+6:                                             Weighted mode    11 1.0021
+7:                                               Simple mode    11 1.0024
+       lo     hi     p
+    <num>  <num> <num>
+1: 0.9937 1.0102 0.641
+2: 0.9937 1.0102 0.641
+3: 0.9954 1.0085 0.558
+4: 0.9830 1.0360 0.514
+5: 0.9933 1.0110 0.638
+6: 0.9904 1.0139 0.737
+7: 0.9894 1.0157 0.723
+PRIMARY IVW: OR=1.002 [0.9937,1.0102] p=0.6412 
+
+--- SENSITIVITY --- 
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Cochran Q p (IVW)= | Egger intercept p=0.587 
+Warning message:
+In MRPRESSO::mr_presso(BetaOutcome = "beta.outcome", BetaExposure = "beta.exposure",  :
+  No outlier were identified, therefore the results for the outlier-corrected MR are set to NA
+PRESSO global p=0.134 
+
+Radial IVW
+
+                   Estimate  Std.Error     t value  Pr(>|t|)
+Effect (Mod.2nd) -0.1832518  0.2353261 -0.77871441 0.4541801
+Iterative        -0.1832610  0.2353332 -0.77872982 0.4541715
+Exact (FE)       -2.5365123 49.2850897 -0.05146612 0.9599676
+Exact (RE)       -2.9599342  2.5752961 -1.14935682 0.2771557
+
+
+Residual standard error: 0.043 on 10 degrees of freedom
+
+F-statistic: 0.61 on 1 and 10 DF, p-value: 0.454
+Q-Statistic for heterogeneity: 0.01857361 on 10 DF , p-value: 1
+
+ No significant outliers 
+Number of iterations = 3
+Warning messages:
+1: In RadialMR::format_radial(d2$beta.outcome, d2$se.outcome, d2$beta.exposure,  :
+  Missing SNP IDs; Generating placeholder values
+2: In RadialMR::ivw_radial(rr) :
+  Significance threshold for outlier detection not specified: Adopting a 95% threshold
+3: In RadialMR::ivw_radial(rr) :
+  Weights not specified: Adopting modified second-order weights
+Radial outliers: 
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Analysing 'ISO_DYSTONIA_GCST90428086' on 'MDD_PGC2025_EUR'
+Detectable OR (80% power)=1.012 
+
+DONE reverse MR 
