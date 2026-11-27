@@ -109,9 +109,6 @@ Scripts are included exactly as they were run, including the local paths they ex
 2. **R² = 0.0053 is a liability-scale quantity.** It is the sum of squared per-SNP correlations from `TwoSampleMR::get_r_from_lor()` with prevalence 0.15. The same instruments give ≈0.036 if the naive observed-scale sum Σ2p(1−p)β² is taken instead; the two differ by ≈1/[P(1−P)] at a case fraction of 0.206. See `code/09_steiger_audit/` and `docs/steiger_r2_audit.md`.
 3. **FinnGen contributes to the PGC MDD 2025 meta-analysis.** Exposure and outcome are therefore not independent samples. The manuscript addresses this with an unconstrained cross-trait LDSC intercept, an overlap-free replication in ieu-b-102, and a quantitative bound on phenotype overlap (~415 cases, 0.1% of the PGC sample).
 
-## What is deliberately not here
-
-- **conjFDR** and **stratified LD score regression** were run during development but are not reported in the manuscript: no variant reached conjFDR < 0.05 (minimum ccFDR 0.088), and the cell-type enrichment estimates for cervical dystonia were uninterpretable because the partitioned heritability contributions were negative. Their code is not included so that the repository matches the manuscript exactly.
 - **Full GWAS summary statistics** are not redistributed; only the instruments and derived summary tables are included.
 - **Individual-level data** are not used anywhere in this work.
 
