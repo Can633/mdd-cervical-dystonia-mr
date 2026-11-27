@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite both the repository and the accompanying manuscript."
+title: "Analysis code for: Shared polygenic architecture and a provisional causal signal linking major depressive disorder to cervical dystonia"
+abstract: "Mendelian randomization, genetic correlation, causal mixture modelling and multivariable MR code and summary results for a study of major depressive disorder and cervical dystonia."
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+type: software
+authors:
+  - family-names: Chen
+    given-names: Wencan
+    affiliation: "The Second Affiliated Hospital of Zhengzhou University"
+  - family-names: Ma
+    given-names: Zhongliang
+    affiliation: "The Second Affiliated Hospital of Zhengzhou University"
+  - family-names: Xia
+    given-names: Bin
+    affiliation: "The Second Affiliated Hospital of Zhengzhou University"
+    email: sahcwc@zzu.edu.cn
+keywords:
+  - Mendelian randomization
+  - genetic correlation
+  - cervical dystonia
+  - major depressive disorder
+  - LD score regression
+  - multivariable Mendelian randomization
+references:
+  - type: article
+    title: "Shared polygenic architecture and a provisional causal signal linking major depressive disorder to cervical dystonia: a genome-wide genetic correlation and Mendelian randomization study"
+    authors:
+      - family-names: Chen
+        given-names: Wencan
+      - family-names: Ma
+        given-names: Zhongliang
+      - family-names: Xia
+        given-names: Bin
+    status: submitted
+    journal: "European Archives of Psychiatry and Clinical Neuroscience"

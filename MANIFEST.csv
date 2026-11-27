@@ -1,0 +1,133 @@
+path,kind,manuscript_link,description,bytes
+code/01_primary_mr/final_analysis.R,code,Tables 2-8; Fig. 1,"Primary univariable MR pipeline: instrument reconstruction, harmonisation, IVW / MR-Egger / weighted median / weighted mode, MR-PRESSO, radial MR, Steiger, leave-one-out, power.",26381
+code/02_replication_howard2019/01_clump.R,code,Table 2 (replication rows); Fig. 2c,Clumping of the Howard 2019 (ieu-b-102) exposure into LD-independent instruments.,1932
+code/02_replication_howard2019/02_mr_analysis.R,code,Table 2 (replication rows); Fig. 2c,"Overlap-free replication MR against FinnGen R13 cervical dystonia, with sensitivity forests.",9305
+code/02_replication_howard2019/03_figures.R,code,Fig. 2c,Draft figures for the replication analysis.,2479
+code/02_replication_howard2019/calc_steiger_liability_R2.R,code,Methods 2.4 (R2 = 0.0053),"Liability-scale variance explained, Steiger estimator: per-SNP r via TwoSampleMR::get_r_from_lor(beta, eaf, ncase, ncontrol, prevalence = 0.15), then sum of r^2.",2940
+code/03_reverse_isolated_dystonia/01_reverse_mr.R,code,Table 2 (reverse rows); Results 3.5,"Reverse MR: isolated dystonia (Laabs 2024, GCST90428086) as exposure, PGC MDD 2025 as outcome.",10147
+code/04_mvmmr/trio01_download.py,code,Methods 2.5,Retrieve covariate GWAS summary statistics through the OpenGWAS API.,3095
+code/04_mvmmr/trio02_build_effects.py,code,Methods 2.5,Extract variant-level effects for the three covariates at the MDD instrument positions.,5323
+code/04_mvmmr/trio02b_fetch_effects.py,code,Methods 2.5,Fallback extraction path for variants missing from the first pass.,3787
+code/04_mvmmr/trio02c_fetch_rest.py,code,Methods 2.5,Completion pass for remaining variants.,3253
+code/04_mvmmr/trio02d_patch_mdd.py,code,Methods 2.5,Patch of MDD effect rows used consistently across univariable and multivariable models.,3300
+code/04_mvmmr/trio03_build_harmonised.R,code,Methods 2.5,"Harmonisation of the four exposures (MDD, insomnia, neuroticism, pain) onto a common allele coding.",3056
+code/04_mvmmr/trio03b_build_model.R,code,Methods 2.5,"Assembly of each multivariable design matrix (main, pain substitutes, instrument substitutes).",2553
+code/04_mvmmr/trio04_analyze.R,code,Table 2 (MVMR rows); Fig. 2a,Multivariable IVW and MVMR-Egger across all covariate models.,3404
+code/04_mvmmr/trio05_robustness.R,code,Fig. 2b; Online Resource 3,"Stepwise models, LASSO variable selection, leave-one-out, collinearity and marginal F statistics.",2387
+code/04_mvmmr/trio06_figures.R,code,Fig. 2a-b,Forest plots for the multivariable and stepwise analyses.,2065
+code/05_ldsc_genetic_correlation/01_run_ldsc.sh,code,Table 3; Methods 2.6,"Munge and LD score regression commands (univariate h2, bivariate rG, cross-trait intercept).",1945
+code/05_ldsc_genetic_correlation/03_parse_ldsc.py,code,Table 3,Parse LDSC logs into ldsc_results.csv / ldsc_summary.json.,6320
+code/05_ldsc_genetic_correlation/04_prepare_logodetect.py,code,Methods 2.7,Build the LOGODetect input after matching variants on rsID and hg19 position.,1280
+code/05_ldsc_genetic_correlation/02_logodetect_run.sh,code,Methods 2.7; Results 3.6,Driver for the local genetic correlation scan across Berisa-Pickrell blocks.,1909
+code/05_ldsc_genetic_correlation/LOGODetect_local.R,code,Methods 2.7; Results 3.6,"Vendored LOGODetect implementation with the settings actually used (windows 20-2000 variants, 5000 Monte Carlo simulations, theta grid 0.50-0.70).",52011
+code/05_ldsc_genetic_correlation/05_figures_gc.R,code,Fig. 3a-b,Global and local genetic correlation figures.,4270
+code/05_ldsc_genetic_correlation/06_build_report.py,code,docs/MR_GC_summary.md,Assemble the genetic correlation report.,17731
+code/06_mixer/01_build_ldpanel.sh,code,Table 3; Fig. 3c,Build the LD panel used by MiXeR.,1389
+code/06_mixer/02_run_mixer.sh,code,Table 3; Fig. 3c,Univariate and bivariate causal mixture fits.,2396
+code/06_mixer/03_parse_results.py,code,Table 3; Fig. 3c,Extract pi / h2 / rho and the shared-variant fraction into MiXeR_summary.tsv.,4021
+code/07_cause/01_prepare_cause_input.R,code,Results 3.4,"Prepare CAUSE input (LD pruning, aligned summary statistics).",1529
+code/07_cause/02_run_cause.R,code,Results 3.4,"Fit null, sharing and causal models.",1578
+code/07_cause/02b_run_cause_compat.R,code,Results 3.4,Compatibility wrapper required by the installed CAUSE / loo versions.,1258
+code/07_cause/02c_ldclump_cause.R,code,Results 3.4,LD clumping of the CAUSE variant set.,2823
+code/08_mr_raps/run_mr_raps.R,code,Table 2 (MR-RAPS rows); Fig. 2a,MR-RAPS fit with robust (Huber and Tukey) and overdispersed weighting variants.,3679
+code/09_steiger_audit/audit_steiger_r2.R,code,Methods 2.4,Audit script comparing candidate r^2 estimators; documents why 0.0053 and 0.0356 refer to the liability and log-odds scales respectively.,3813
+code/09_steiger_audit/recompute_steiger_195.R,code,Methods 2.4,Recompute the 195-variant Steiger r^2 from Supplementary Material 1.,2624
+code/09_steiger_audit/compare_r2_methods.py,code,Methods 2.4,Tabulate the two r^2 estimators side by side.,2717
+code/10_figures/draw_fig1.R,code,Fig. 1,Scatter of per-SNP Wald ratios with the five estimator slopes.,3704
+code/10_figures/draw_fig2.R,code,Fig. 2,"Multivariable panels (a), stepwise panel (b), replication sensitivity panel (c).",5834
+code/10_figures/draw_fig3.R,code,Fig. 3,"Heritability bar panel (a), local genetic correlation panel (b), MiXeR overlap panel (c).",5922
+code/11_supplementary/build_esm.py,code,Online Resources 1-4,Assemble the four supplementary workbooks.,10694
+results/01_instruments/Table1_instruments.csv,result,Online Resource 1; Table 1,"The 195 MDD instrument variants with effects, standard errors, allele frequencies, P values and sample sizes.",36667
+results/01_instruments/instrument_strength.csv,result,Methods 2.3,"F statistics per instrument (mean 43.98, minimum 29.57).",460
+results/01_instruments/Table0_dataset_info.csv,result,Table 1,Dataset metadata for both GWAS sources.,567
+results/02_primary_mr/Table2_main_MR.csv,result,Table 2,Primary MR estimates for all five methods.,1131
+results/02_primary_mr/Table3_sensitivity_all_methods.csv,result,Table 2,Sensitivity analyses across all estimators.,2825
+results/02_primary_mr/Table3b_sensitivity_IVW.csv,result,Table 2,"IVW sensitivity analyses (palindromes, allele-frequency differences, outcome-nominal variants).",632
+results/02_primary_mr/Table4a_heterogeneity.csv,result,Results 3.2,Cochran Q and I^2.,465
+results/02_primary_mr/Table4b_egger_intercept.csv,result,Results 3.2,MR-Egger intercept tests.,267
+results/02_primary_mr/Table5a_single_snp.csv,result,Online Resource 2,Per-variant Wald ratios.,56281
+results/02_primary_mr/Table5b_leave_one_out.csv,result,Online Resource 2,Leave-one-out estimates.,42625
+results/02_primary_mr/Table6a_MRPRESSO_main.csv,result,Results 3.2,MR-PRESSO global test and outlier count.,184
+results/02_primary_mr/Table6b_MRPRESSO_tests.csv,result,Results 3.2,MR-PRESSO distortion tests.,137
+results/02_primary_mr/Table6c_radial_outliers.csv,result,Results 3.2,Radial MR outlier detection.,6
+results/02_primary_mr/Table7a_steiger_lor.csv,result,Methods 2.4,Steiger directionality test on the liability scale.,302
+results/02_primary_mr/Table7b_steiger_comparison.csv,result,Methods 2.4,Comparison of the two r^2 estimators.,329
+results/02_primary_mr/Table8_power.csv,result,Results 3.2,Power across effect sizes (72% at OR 1.5; 80% at OR 1.57).,514
+results/02_primary_mr/Table8b_power_summary.csv,result,Results 3.2,Power summary by case count.,106
+results/03_replication/Table1_instruments.csv,result,Table 2 (replication rows),Howard 2019 instruments (47 harmonised).,8400
+results/03_replication/Table2_main_MR.csv,result,Table 2 (replication rows),Replication estimates: IVW 1.92 (1.13-3.28).,1051
+results/03_replication/Table3_sensitivity.csv,result,Fig. 2c,Replication sensitivity analyses.,4256
+results/03_replication/Table3b_sensitivity_IVW.csv,result,Fig. 2c,IVW sensitivity rows shown in Fig. 2c.,868
+results/03_replication/Table4a_heterogeneity.csv,result,Results 3.4,Heterogeneity in the replication sample.,330
+results/03_replication/Table4b_egger.csv,result,Results 3.4,MR-Egger intercept in the replication sample.,199
+results/03_replication/Table5a_singlesnp.csv,result,Online Resource 3,"Per-variant ratios, replication.",7304
+results/03_replication/Table5b_loo.csv,result,Online Resource 3,"Leave-one-out, replication.",7263
+results/03_replication/Table8_power.csv,result,Results 3.4,Power in the replication sample.,143
+results/03_replication/steiger_liability_R2.csv,result,Methods 2.4,Liability-scale r^2 under prevalence 0.15 and 0.10.,311
+results/03_replication/summary_metrics.csv,result,Results 3.4,Headline metrics for the replication.,421
+results/04_reverse_laabs/Rev_Table1_instruments.csv,result,Table 2 (reverse rows),The 11 isolated-dystonia instruments.,2418
+results/04_reverse_laabs/Rev_Table2_main_MR.csv,result,Table 2 (reverse rows),"Reverse estimates: IVW 1.002 (0.994-1.010), P = 0.64.",1074
+results/04_reverse_laabs/Rev_Table3_sensitivity.csv,result,Results 3.5,Reverse sensitivity analyses.,1373
+results/04_reverse_laabs/Rev_Table4a_heterogeneity.csv,result,Results 3.5,Reverse heterogeneity.,390
+results/04_reverse_laabs/Rev_Table4b_egger_intercept.csv,result,Results 3.5,Reverse Egger intercept (P = 0.59).,78
+results/04_reverse_laabs/Rev_Table5a_single_snp.csv,result,Online Resource 4,Reverse per-variant ratios.,1326
+results/04_reverse_laabs/Rev_Table5b_leave_one_out.csv,result,Online Resource 4,Reverse leave-one-out.,528
+results/04_reverse_laabs/Rev_Table6_presso.json,result,Results 3.5,Reverse MR-PRESSO.,52
+results/04_reverse_laabs/Rev_Table7_radial_outliers.csv,result,Results 3.5,Reverse radial outliers.,29
+results/04_reverse_laabs/Rev_Table8_power.csv,result,Results 3.5,Reverse power (80% detectable OR 1.012).,43
+results/04_reverse_laabs/Rev_Table8b_power_by_OR.csv,result,Results 3.5,Reverse power by effect size.,36
+results/04_reverse_laabs/Rev_summary.csv,result,Results 3.5,Reverse headline metrics.,320
+results/05_mvmmr/main_all.tsv,result,Table 2 (MVMR rows),MVMR-IVW for every covariate model (MDD OR 1.63 in the main model).,4614
+results/05_mvmmr/egger_all.tsv,result,Table 2 (MVMR rows),MVMR-Egger for every covariate model.,4607
+results/05_mvmmr/univariable_all.tsv,result,Table 2,Univariable reference on the same instrument set (OR 1.5055).,1799
+results/05_mvmmr/stepwise_main.tsv,result,Fig. 2b,Stepwise covariate addition (1.505 to 1.634).,1005
+results/05_mvmmr/instrument_strength.tsv,result,Fig. 2b; Online Resource 3,Marginal first-stage F per exposure.,1771
+results/05_mvmmr/collinearity.tsv,result,Online Resource 3,Condition numbers per model.,185
+results/05_mvmmr/lasso_all.tsv,result,Online Resource 3,LASSO-selected exposures.,122
+results/05_mvmmr/loo_main.tsv,result,Online Resource 3,MVMR leave-one-out.,13065
+results/05_mvmmr/models/matrix_main.tsv,result,Methods 2.5,Design matrix of the main four-exposure model (195 variants).,16587
+results/05_mvmmr/models/matrix_pain_headache.tsv,result,Fig. 2a,Substitute pain phenotype: headache.,16603
+results/05_mvmmr/models/matrix_pain_neck.tsv,result,Fig. 2a,Substitute pain phenotype: neck or shoulder.,16604
+results/05_mvmmr/models/matrix_ins_alt.tsv,result,Fig. 2a,Substitute insomnia source (ukb-a-13).,16579
+results/05_mvmmr/models/matrix_neu_alt.tsv,result,Fig. 2a,Substitute neuroticism source (ebi-a-GCST005232).,16332
+results/05_mvmmr/models/matrix_both_alt.tsv,result,Fig. 2a,Both substitute sources simultaneously.,16324
+results/06_ldsc/ldsc_results.csv,result,Table 3,"Parsed LDSC output: rG 0.275 (0.070), P 7.94e-5, h2 and intercepts.",499
+results/06_ldsc/ldsc_summary.json,result,Table 3,Machine-readable LDSC summary.,2493
+results/06_ldsc/logs/h2_mdd.log,log,Table 3,"Raw univariate LDSC log, major depressive disorder.",1542
+results/06_ldsc/logs/h2_cd.log,log,Table 3,"Raw univariate LDSC log, cervical dystonia.",1540
+results/06_ldsc/logs/rg_cd_mdd.log,log,Table 3,Raw bivariate LDSC log; the authoritative source for every genetic correlation figure in the manuscript.,2834
+results/06_ldsc/logs/munge_mdd.log,log,Methods 2.6,Munge summary for the depression GWAS.,2058
+results/06_ldsc/logs/munge_cd.log,log,Methods 2.6,Munge summary for the dystonia GWAS.,2057
+results/07_mixer/MiXeR_summary.tsv,result,Table 3; Fig. 3c,"Causal variant counts, h2, shared fraction 0.8455, rho = 0.914.",1401
+results/07_mixer/mdd.fit.json,result,Table 3,"Univariate MiXeR fit, depression.",6654
+results/07_mixer/cd.fit.json,result,Table 3,"Univariate MiXeR fit, cervical dystonia.",6674
+results/07_mixer/mdd_vs_cd.fit.json,result,Table 3,Bivariate MiXeR fit.,8069
+results/08_cause/cause_elpd.csv,result,Results 3.4,"ELPD differences between null, sharing and causal models.",268
+results/08_cause/cause_summary.txt,result,Results 3.4,CAUSE posterior summaries; the causal-model P value of 0.21 quoted in the manuscript.,330
+results/09_mr_raps/MR_RAPS_results.tsv,result,Table 2 (MR-RAPS rows),"MR-RAPS and robust variants (OR 1.52, P = 0.009).",895
+results/09_mr_raps/MR_RAPS_vs_IVW.tsv,result,Table 2,MR-RAPS against IVW on the same instruments.,880
+figures/Fig1.pdf,figure,Fig. 1,Final vector figure as submitted.,21463
+figures/Fig2.pdf,figure,Fig. 2,Final vector figure as submitted.,7198
+figures/Fig3.pdf,figure,Fig. 3,Final vector figure as submitted.,5911
+figures/Fig1.eps,figure,Fig. 1,"EPS version, the format Springer prefers for vector art.",34794
+figures/Fig2.eps,figure,Fig. 2,EPS version.,20126
+figures/Fig3.eps,figure,Fig. 3,EPS version.,17970
+docs/MR_summary.md,doc,Tables 2-8,Narrative record of the primary MR run.,5749
+docs/MR_GC_summary.md,doc,Table 3,Narrative record of the LDSC and LOGODetect run.,4631
+docs/ldsc_sample_size_memo.md,doc,Methods 2.1,"Why LDSC uses per-variant effective N while LOGODetect needs a scalar N (1,330,249).",6177
+docs/MiXeR_report.md,doc,Table 3,Narrative record of the MiXeR fits.,6894
+docs/CAUSE_report.md,doc,Results 3.4,Narrative record of the CAUSE run.,7437
+docs/MR_RAPS_report.md,doc,Table 2,Narrative record of the MR-RAPS run.,4855
+docs/MVMR_report.md,doc,Methods 2.5; Fig. 2a-b,"Narrative record of the multivariable MR run, including the weak-instrument caveats.",9817
+docs/MVMR_report_all_models.md,doc,Methods 2.5,"Narrative record covering the earlier, wider covariate model rounds.",8928
+docs/replication_report.md,doc,Table 2 (replication rows),Narrative record of the overlap-free replication.,8332
+docs/reverse_report.md,doc,Results 3.5,Narrative record of the bidirectional analysis against isolated dystonia.,5555
+docs/steiger_r2_audit.md,doc,Methods 2.4,Why r^2 = 0.0053 (liability scale) and 0.0356 (log-odds scale) are both correct.,6959
+docs/figure_notes.md,doc,Figs. 1-3,Figure construction notes.,5852
+docs/esm_notes.md,doc,Online Resources 1-4,Contents of the four supplementary workbooks.,4754
+logs/primary_analysis_log.txt,log,all tables,"Console log of the primary MR run, including software versions.",2544
+logs/primary_run_stdout.txt,log,all tables,Full console output of the primary run.,5535
+logs/replication_stdout.txt,log,Table 2,Console output of the replication run.,3287
+logs/reverse_stdout.txt,log,Results 3.5,Console output of the reverse MR run.,4069
+logs/mvmmr_stdout.txt,log,Table 2; Fig. 2a,Console output of the multivariable run.,4750
+MANIFEST.csv,meta,this file,"Every file in the repository, its role and the manuscript element it produces.",
